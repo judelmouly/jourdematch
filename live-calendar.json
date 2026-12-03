@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-02T03:05:16Z",
-  "period": "2026-11-02 -> 2027-01-31",
+  "generated_at": "2026-12-03T08:01:21Z",
+  "period": "2026-11-03 -> 2027-02-01",
   "matches": [
-    {
-      "competition": "Ligue 1",
-      "season": "2026-2027",
-      "round": "9",
-      "date": "2026-11-02",
-      "home": "Lorient",
-      "away": "Brest"
-    },
     {
       "competition": "Betclic Élite",
       "season": "2026-2027",
@@ -33,14 +25,6 @@
       "date": "2026-11-06",
       "home": "Toulouse",
       "away": "Strasbourg"
-    },
-    {
-      "competition": "Betclic Élite",
-      "season": "2026-2027",
-      "round": "7",
-      "date": "2026-11-06",
-      "home": "Boulazac Basket Dordogne",
-      "away": "Gravelines-Dunkerque"
     },
     {
       "competition": "Ligue 1",
@@ -107,20 +91,45 @@
       "away": "Lyon"
     },
     {
-      "competition": "Basketball Champions League",
+      "competition": "TOP 14",
       "season": "2026-2027",
-      "round": "4",
-      "date": "2026-11-10",
-      "home": "KK Spartak Subotica",
-      "away": "Cholet"
+      "round": "9",
+      "date": "2026-11-08",
+      "home": "Stade Rochelais",
+      "away": "Aviron Bayonnais"
     },
     {
-      "competition": "Basketball Champions League",
+      "competition": "TOP 14",
       "season": "2026-2027",
-      "round": "4",
+      "round": "9",
+      "date": "2026-11-08",
+      "home": "Vannes",
+      "away": "Union Bordeaux Bègles"
+    },
+    {
+      "competition": "Ligue Magnus",
+      "season": "2026-2027",
+      "round": "11",
+      "date": "2026-11-10",
+      "home": "Pionniers de Chamonix Mont-Blanc",
+      "away": "Brûleurs de Loups de Grenoble"
+    },
+    {
+      "competition": "Ligue Magnus",
+      "season": "2026-2027",
+      "round": "12",
+      "date": "2026-11-10",
+      "home": "Ducs d'Angers",
+      "away": "Dragons de Rouen"
+    },
+    {
+      "competition": "France Basketball (F)",
+      "season": "2026-2027",
+      "round": "EuroBasket Women",
       "date": "2026-11-11",
-      "home": "BC Lietuvos rytas",
-      "away": "Nanterre"
+      "home": "France Basketball Women",
+      "away": "Great Britain Basketball Women",
+      "venue": ""
     },
     {
       "competition": "Ligue Magnus",
@@ -177,54 +186,6 @@
       "date": "2026-11-20",
       "home": "Saint-Raphaël Var Handball",
       "away": "C Chartres Métropole Handball"
-    },
-    {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "16",
-      "date": "2026-11-20",
-      "home": "Rapaces de Gap",
-      "away": "Jokers de Cergy-Pontoise"
-    },
-    {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "16",
-      "date": "2026-11-20",
-      "home": "Dragons de Rouen",
-      "away": "Aigles de Nice"
-    },
-    {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "16",
-      "date": "2026-11-20",
-      "home": "Brûleurs de Loups de Grenoble",
-      "away": "Diables Rouges de Briançon"
-    },
-    {
-      "competition": "Championnat National",
-      "season": "2026-2027",
-      "round": "13",
-      "date": "2026-11-21",
-      "home": "Quevilly-Rouen Métropole",
-      "away": "Valenciennes"
-    },
-    {
-      "competition": "Championnat National",
-      "season": "2026-2027",
-      "round": "13",
-      "date": "2026-11-21",
-      "home": "Bastia",
-      "away": "Villefranche Beaujolais"
-    },
-    {
-      "competition": "Championnat National",
-      "season": "2026-2027",
-      "round": "13",
-      "date": "2026-11-21",
-      "home": "Le Puy-en-Velay",
-      "away": "Paris 13 Atletico"
     },
     {
       "competition": "Starligue",
@@ -291,30 +252,6 @@
       "away": "Flammes Carolo Basket"
     },
     {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2026-11-22",
-      "home": "Gothiques d'Amiens",
-      "away": "Dragons de Rouen"
-    },
-    {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2026-11-22",
-      "home": "Hormadi Anglet",
-      "away": "Rapaces de Gap"
-    },
-    {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2026-11-22",
-      "home": "Boxers de Bordeaux",
-      "away": "Aigles de Nice"
-    },
-    {
       "competition": "Championnat National",
       "season": "2026-2027",
       "round": "13",
@@ -363,12 +300,37 @@
       "away": "HBC Nantes"
     },
     {
-      "competition": "Starligue",
+      "competition": "France Basketball (H)",
       "season": "2026-2027",
-      "round": "12",
-      "date": "2026-11-29",
-      "home": "Dunkerque Handball Grand Littoral",
-      "away": "Paris Saint-Germain Handball"
+      "round": "FIBA Basketball World Cup",
+      "date": "2026-11-30",
+      "home": "France Basketball",
+      "away": "Sweden Basketball",
+      "venue": ""
+    },
+    {
+      "competition": "Pro B / Élite 2",
+      "season": "2026-2027",
+      "round": "13",
+      "date": "2026-12-08",
+      "home": "Orléans Loiret Basket",
+      "away": "Denain Voltaire Basket"
+    },
+    {
+      "competition": "Pro B / Élite 2",
+      "season": "2026-2027",
+      "round": "13",
+      "date": "2026-12-08",
+      "home": "UJAP Quimper 29",
+      "away": "Rouen Métropole Basket"
+    },
+    {
+      "competition": "Pro B / Élite 2",
+      "season": "2026-2027",
+      "round": "13",
+      "date": "2026-12-08",
+      "home": "Poitiers Basket 86",
+      "away": "Alliance Sport Alsace"
     },
     {
       "competition": "UEFA Champions League",
@@ -377,6 +339,22 @@
       "date": "2026-12-09",
       "home": "Lens",
       "away": "Bodø/Glimt"
+    },
+    {
+      "competition": "CEV Champions League (volley)",
+      "season": "2026-2027",
+      "round": "1",
+      "date": "2026-12-09",
+      "home": "Ziraat Bankası",
+      "away": "Montpellier HSC"
+    },
+    {
+      "competition": "CEV Champions League (volley)",
+      "season": "2026-2027",
+      "round": "1",
+      "date": "2026-12-09",
+      "home": "Verona Volley",
+      "away": "Tours Volley-Ball"
     },
     {
       "competition": "Pro B / Élite 2",
@@ -427,6 +405,14 @@
       "away": "FC Grenoble"
     },
     {
+      "competition": "Euroleague (basket)",
+      "season": "2026-2027",
+      "round": "18",
+      "date": "2026-12-17",
+      "home": "Lyon-Villeurbanne",
+      "away": "Dubai Basketball"
+    },
+    {
       "competition": "Pro D2",
       "season": "2026-2027",
       "round": "15",
@@ -449,30 +435,6 @@
       "date": "2026-12-18",
       "home": "CA Brive",
       "away": "Soyaux Angoulême XV Charente"
-    },
-    {
-      "competition": "Pro B / Élite 2",
-      "season": "2026-2027",
-      "round": "15",
-      "date": "2026-12-18",
-      "home": "Saint-Quentin Basket-Ball",
-      "away": "Caen Basket Calvados"
-    },
-    {
-      "competition": "Pro B / Élite 2",
-      "season": "2026-2027",
-      "round": "15",
-      "date": "2026-12-18",
-      "home": "Rouen Métropole Basket",
-      "away": "Châlons-Reims"
-    },
-    {
-      "competition": "Pro B / Élite 2",
-      "season": "2026-2027",
-      "round": "15",
-      "date": "2026-12-18",
-      "home": "UJAP Quimper 29",
-      "away": "ALM Évreux Basket"
     },
     {
       "competition": "Euroleague (basket)",
@@ -515,28 +477,12 @@
       "away": "Bourg-en-Bresse"
     },
     {
-      "competition": "Marmara SpikeLigue",
+      "competition": "Challenge Cup (rugby)",
       "season": "2026-2027",
-      "round": "14",
+      "round": "3",
       "date": "2027-01-08",
-      "home": "Nice Volley-Ball",
-      "away": "Tours Volley-Ball"
-    },
-    {
-      "competition": "Marmara SpikeLigue",
-      "season": "2026-2027",
-      "round": "14",
-      "date": "2027-01-08",
-      "home": "Arago de Sète",
-      "away": "AS Cannes"
-    },
-    {
-      "competition": "Marmara SpikeLigue",
-      "season": "2026-2027",
-      "round": "14",
-      "date": "2027-01-08",
-      "home": "Montpellier HSC",
-      "away": "Saint-Nazaire VBA"
+      "home": "Dragons",
+      "away": "Aviron Bayonnais"
     },
     {
       "competition": "Betclic Élite",
@@ -561,6 +507,38 @@
       "date": "2027-01-09",
       "home": "Dijon",
       "away": "Élan Chalon"
+    },
+    {
+      "competition": "Challenge Cup (rugby)",
+      "season": "2026-2027",
+      "round": "3",
+      "date": "2027-01-09",
+      "home": "RC Toulonnais",
+      "away": "Ospreys"
+    },
+    {
+      "competition": "Challenge Cup (rugby)",
+      "season": "2026-2027",
+      "round": "3",
+      "date": "2027-01-09",
+      "home": "The Sharks",
+      "away": "Castres Olympique"
+    },
+    {
+      "competition": "Challenge Cup (rugby)",
+      "season": "2026-2027",
+      "round": "3",
+      "date": "2027-01-10",
+      "home": "USA Perpignan",
+      "away": "Ulster"
+    },
+    {
+      "competition": "Challenge Cup (rugby)",
+      "season": "2026-2027",
+      "round": "3",
+      "date": "2027-01-10",
+      "home": "Vannes",
+      "away": "Black Lion"
     },
     {
       "competition": "Ligue 1",
@@ -603,22 +581,6 @@
       "away": "Lens"
     },
     {
-      "competition": "Challenge Cup (rugby)",
-      "season": "2026-2027",
-      "round": "4",
-      "date": "2027-01-16",
-      "home": "Aviron Bayonnais",
-      "away": "Zebre"
-    },
-    {
-      "competition": "Challenge Cup (rugby)",
-      "season": "2026-2027",
-      "round": "4",
-      "date": "2027-01-16",
-      "home": "Castres Olympique",
-      "away": "Scarlets"
-    },
-    {
       "competition": "Ligue 1",
       "season": "2026-2027",
       "round": "16",
@@ -643,22 +605,6 @@
       "away": "Toulouse"
     },
     {
-      "competition": "Challenge Cup (rugby)",
-      "season": "2026-2027",
-      "round": "4",
-      "date": "2027-01-17",
-      "home": "Lyon OU",
-      "away": "Newcastle Red Bulls"
-    },
-    {
-      "competition": "Challenge Cup (rugby)",
-      "season": "2026-2027",
-      "round": "4",
-      "date": "2027-01-17",
-      "home": "Cheetahs",
-      "away": "USA Perpignan"
-    },
-    {
       "competition": "Ligue Magnus",
       "season": "2026-2027",
       "round": "32",
@@ -681,6 +627,14 @@
       "date": "2027-01-19",
       "home": "Rapaces de Gap",
       "away": "Diables Rouges de Briançon"
+    },
+    {
+      "competition": "La Boulangère Wonderligue",
+      "season": "2026-2027",
+      "round": "4",
+      "date": "2027-01-20",
+      "home": "Chartres Basket Feminin",
+      "away": "Angers Women"
     },
     {
       "competition": "Ligue Magnus",
@@ -755,30 +709,6 @@
       "away": "Toulouse Métropole Basket"
     },
     {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "35",
-      "date": "2027-01-29",
-      "home": "Gothiques d'Amiens",
-      "away": "Jokers de Cergy-Pontoise"
-    },
-    {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "35",
-      "date": "2027-01-29",
-      "home": "Hormadi Anglet",
-      "away": "Brûleurs de Loups de Grenoble"
-    },
-    {
-      "competition": "Ligue Magnus",
-      "season": "2026-2027",
-      "round": "35",
-      "date": "2027-01-29",
-      "home": "Boxers de Bordeaux",
-      "away": "Ducs d'Angers"
-    },
-    {
       "competition": "Championnat National",
       "season": "2026-2027",
       "round": "18",
@@ -801,46 +731,6 @@
       "date": "2027-01-30",
       "home": "Concarneau",
       "away": "Quevilly-Rouen Métropole"
-    },
-    {
-      "competition": "La Boulangère Wonderligue",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2027-01-30",
-      "home": "Bourges Women",
-      "away": "Basket Landes Women"
-    },
-    {
-      "competition": "La Boulangère Wonderligue",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2027-01-30",
-      "home": "Charnay Women",
-      "away": "Landerneau Bretagne Basket"
-    },
-    {
-      "competition": "La Boulangère Wonderligue",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2027-01-30",
-      "home": "Flammes Carolo Basket",
-      "away": "Chartres Basket Feminin"
-    },
-    {
-      "competition": "La Boulangère Wonderligue",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2027-01-31",
-      "home": "ESB Villeneuve-dAscq Women",
-      "away": "Lyon Féminin"
-    },
-    {
-      "competition": "La Boulangère Wonderligue",
-      "season": "2026-2027",
-      "round": "17",
-      "date": "2027-01-31",
-      "home": "La Tronche Meylan",
-      "away": "BLMA Women"
     }
   ]
 }
